@@ -1,0 +1,14 @@
+.icon {
+	width: 1em; height: 1em;
+	vertical-align: middle;
+	fill: currentColor;
+	overflow: hidden;
+}
+
+.block {
+	display: block;
+}
+
+.inline-block {
+	display: inline-block;
+}

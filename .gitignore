@@ -1,0 +1,13 @@
+### Vuejs template
+# Recommended template: Node.gitignore
+
+/**/node_modules/
+/**/package-lock.json/
+/**/pnpm-lock.yaml
+
+dist/
+npm-debug.log
+yarn-error.log
+
+
+
