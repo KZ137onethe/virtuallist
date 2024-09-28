@@ -16,7 +16,7 @@
 
    使用虚拟列表渲染10000条数据花费时间图：
 
-   <img src="assets\virtual_list_render.png" alt="virtual_list_render" />
+   <img src="assets/virtual_list_render.png" alt="virtual_list_render" />
 
    具体介绍可以参考：[「前端进阶」高性能渲染十万条数据(虚拟列表)](https://juejin.cn/post/6844903982742110216?searchId=202409252228230A0EF4E31D9CB8BB5E6C)
 
@@ -24,10 +24,9 @@
 
    * 截取列表的一部分在可视区域显示（只渲染这部分），两端空白占位来填充
 
-   <img src="assets\长列表虚拟滚动.png" alt="长列表虚拟滚动"  />
+   <img src="assets/长列表虚拟滚动.png" alt="长列表虚拟滚动"  />
 
    * 点击单条列表数据的详情之后返回列表数据页面，回到原先浏览的位置（记录位置）
-
 2. 后端
 
    后端用的node.js，很简单，数据是通过@faker-js/faker来模拟的（主要生成的是英文）
