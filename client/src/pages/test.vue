@@ -1,9 +1,9 @@
 <script setup lang="ts">
-import {onMounted, readonly, ref} from "vue";
+import {onMounted, ref} from "vue";
 import Card from "../components/Card.vue";
 
 const data = ref<any[]>([])
-const limit = readonly(10000)
+const limit = 10000
 
 onMounted(() => {
   fetch("/api/data?num=" + limit, {

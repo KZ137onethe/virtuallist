@@ -6,7 +6,7 @@ const keepComponentName = ['page', 'plugin']
 
 <template>
   <div class="app-view">
-    <router-view name="plugin" v-slot="{ Component }">
+    <router-view name="default" v-slot="{ Component }">
       <keep-alive :include="keepComponentName">
         <component :is="Component"></component>
       </keep-alive>

@@ -5,7 +5,7 @@ import { throttle } from "lodash-es"
 
 const state = reactive({
   data: [] as any[],
-  limit: 30,
+  limit: 10000,
   reqStatus: true,
 })
 const container = reactive<{
