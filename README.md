@@ -4,7 +4,9 @@
 
 参考视频：[Vue 移动端企业级实战 - 长列表虚拟滚动高阶插件封装](https://www.bilibili.com/video/BV1ab4y127Hp/?spm_id_from=333.1007.top_right_bar_window_custom_collection.content.click&vd_source=1c6268f99220acd2592c93a3a87cbe31)
 可以1.5倍速看
-注意:视频是用Vue2实现的，我这部分使用的是Vue3；字体图标使用的是[阿里巴巴矢量图标库](https://www.iconfont.cn/?spm=a313x.home_index.i3.d4d0a486a.17833a8115eVeE)的 资源管理-项目-在线链接服务（Symbol）
+
+> * 视频是用Vue2实现的，我这部分使用的是Vue3；
+> * 字体图标使用的是[阿里巴巴矢量图标库](https://www.iconfont.cn/?spm=a313x.home_index.i3.d4d0a486a.17833a8115eVeE)的 资源管理-项目-在线链接服务（Symbol）
 
 1. 前端
 
