@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import {onMounted, ref} from "vue";
 import Card from "../components/Card.vue";
+import { runMemoryMeasurements } from "../utils";
 
 const data = ref<any[]>([])
 const limit = 10000
@@ -13,6 +14,7 @@ onMounted(() => {
   .then((res) => {
     const { data: articleData } = res
     data.value = articleData
+    runMemoryMeasurements(data.value)
   })
 })
 </script>

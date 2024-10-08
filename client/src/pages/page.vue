@@ -2,6 +2,7 @@
 import {computed, nextTick, onActivated, onMounted, reactive, ref, toRefs, toValue} from "vue";
 import Card from "../components/Card.vue"
 import { throttle } from "lodash-es"
+import { runMemoryMeasurements } from "../utils";
 
 const state = reactive({
   data: [] as any[],
@@ -107,6 +108,7 @@ onMounted( async () => {
   console.log('page demo')
   const { data: dataList } = await getData(state.limit)
   state.data = dataList
+  runMemoryMeasurements(dataList)
   await nextTick(() => {
     offsetHeight.value = <number>toValue(element)!.offsetHeight
     getContentSize()
